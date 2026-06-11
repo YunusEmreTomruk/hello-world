@@ -2,6 +2,8 @@ import { getTranslations } from 'next-intl/server';
 import { createClient } from '@/lib/supabase/server';
 import { TransactionFeed } from '@/components/transactions/TransactionFeed';
 
+export const revalidate = 30;
+
 export default async function TransactionsPage() {
   const t = await getTranslations('transactions');
   const supabase = createClient();

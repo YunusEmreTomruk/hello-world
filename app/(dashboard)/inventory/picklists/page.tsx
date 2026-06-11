@@ -2,6 +2,8 @@ import { getTranslations } from 'next-intl/server';
 import { createClient } from '@/lib/supabase/server';
 import { PickListHub } from '@/components/inventory/PickListHub';
 
+export const revalidate = 30;
+
 export default async function PickListsPage() {
   const t = await getTranslations('inventory');
   const supabase = createClient();

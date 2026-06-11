@@ -3,6 +3,8 @@ import { getTranslations } from 'next-intl/server';
 import { createClient } from '@/lib/supabase/server';
 import { DiagnosticsPanel } from '@/components/machines/DiagnosticsPanel';
 
+export const revalidate = 30;
+
 export default async function DiagnosticsPage({ params }: { params: { machineId: string } }) {
   const t = await getTranslations('machine');
   const supabase = createClient();

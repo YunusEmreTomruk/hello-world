@@ -6,6 +6,8 @@ import { FormattedMoney } from '@/components/shared/FormattedMoney';
 import { WithdrawalWidget } from '@/components/financials/WithdrawalWidget';
 import Link from 'next/link';
 
+export const revalidate = 30;
+
 export default async function FinancialsPage() {
   const t = await getTranslations('financials');
   const supabase = createClient();

@@ -1,6 +1,8 @@
 import { getTranslations } from 'next-intl/server';
 import { NotificationPreferences } from '@/components/settings/NotificationPreferences';
 
+export const revalidate = 30;
+
 export default async function NotificationSettingsPage() {
   const t = await getTranslations('notifications');
   return (

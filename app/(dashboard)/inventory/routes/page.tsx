@@ -2,6 +2,8 @@ import { getTranslations } from 'next-intl/server';
 import { createClient } from '@/lib/supabase/server';
 import { RoutePlanner } from '@/components/inventory/RoutePlanner';
 
+export const revalidate = 30;
+
 export default async function RoutesPage() {
   const t = await getTranslations('routes');
   const supabase = createClient();

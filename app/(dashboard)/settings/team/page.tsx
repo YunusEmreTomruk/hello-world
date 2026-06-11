@@ -2,6 +2,8 @@ import { getTranslations } from 'next-intl/server';
 import { createClient } from '@/lib/supabase/server';
 import { TeamPanel } from '@/components/settings/TeamPanel';
 
+export const revalidate = 30;
+
 export default async function TeamPage() {
   const t = await getTranslations('team');
   const supabase = createClient();

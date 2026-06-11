@@ -2,6 +2,8 @@ import { getTranslations } from 'next-intl/server';
 import { createClient } from '@/lib/supabase/server';
 import { AnalyticsDashboard } from '@/components/analytics/AnalyticsDashboard';
 
+export const revalidate = 30;
+
 export default async function AnalyticsPage() {
   const t = await getTranslations('analytics');
   const supabase = createClient();

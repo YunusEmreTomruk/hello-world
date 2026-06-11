@@ -2,6 +2,8 @@ import { getTranslations } from 'next-intl/server';
 import { createClient } from '@/lib/supabase/server';
 import { FleetOverview } from '@/components/dashboard/FleetOverview';
 
+export const revalidate = 30;
+
 export default async function DashboardPage() {
   const t = await getTranslations('dashboard');
   const supabase = createClient();

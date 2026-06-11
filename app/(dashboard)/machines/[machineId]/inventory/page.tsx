@@ -3,6 +3,8 @@ import { getTranslations } from 'next-intl/server';
 import { createClient } from '@/lib/supabase/server';
 import { InventoryTable, type InventoryRow } from '@/components/inventory/InventoryTable';
 
+export const revalidate = 30;
+
 export default async function MachineInventoryPage({
   params,
 }: {

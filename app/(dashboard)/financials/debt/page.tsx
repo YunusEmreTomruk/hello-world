@@ -3,6 +3,8 @@ import { getTranslations } from 'next-intl/server';
 import { createClient } from '@/lib/supabase/server';
 import { DebtQueue } from '@/components/financials/DebtQueue';
 
+export const revalidate = 30;
+
 export default async function DebtPage() {
   const t = await getTranslations('financials');
   const supabase = createClient();

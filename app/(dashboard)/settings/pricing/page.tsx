@@ -2,6 +2,8 @@ import { getTranslations } from 'next-intl/server';
 import { createClient } from '@/lib/supabase/server';
 import { PricingPanel } from '@/components/settings/PricingPanel';
 
+export const revalidate = 30;
+
 export default async function PricingPage() {
   const t = await getTranslations('settings');
   const supabase = createClient();

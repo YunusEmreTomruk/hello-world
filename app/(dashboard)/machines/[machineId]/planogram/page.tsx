@@ -3,6 +3,8 @@ import { getTranslations } from 'next-intl/server';
 import { createClient } from '@/lib/supabase/server';
 import { PlanogramEditor } from '@/components/planogram/PlanogramEditor';
 
+export const revalidate = 30;
+
 export default async function PlanogramPage({ params }: { params: { machineId: string } }) {
   const t = await getTranslations('planogram');
   const supabase = createClient();

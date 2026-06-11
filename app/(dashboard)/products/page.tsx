@@ -14,6 +14,8 @@ import { StatusBadge } from '@/components/shared/StatusBadge';
 import { EmptyState } from '@/components/shared/EmptyState';
 import { FormattedMoney } from '@/components/shared/FormattedMoney';
 
+export const revalidate = 30;
+
 const PAGE_SIZE = 50;
 
 export default async function ProductsPage({

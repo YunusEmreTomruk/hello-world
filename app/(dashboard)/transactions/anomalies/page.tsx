@@ -2,6 +2,8 @@ import { getTranslations } from 'next-intl/server';
 import { createClient } from '@/lib/supabase/server';
 import { AnomalyQueue } from '@/components/transactions/AnomalyQueue';
 
+export const revalidate = 30;
+
 export default async function AnomaliesPage() {
   const t = await getTranslations('anomalies');
   const supabase = createClient();

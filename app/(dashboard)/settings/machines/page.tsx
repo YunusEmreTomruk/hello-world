@@ -2,6 +2,8 @@ import { getTranslations } from 'next-intl/server';
 import { createClient } from '@/lib/supabase/server';
 import { MachineConfigPanel } from '@/components/settings/MachineConfigPanel';
 
+export const revalidate = 30;
+
 export default async function MachineSettingsPage() {
   const t = await getTranslations('settings');
   const supabase = createClient();

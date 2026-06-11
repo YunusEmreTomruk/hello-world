@@ -1,6 +1,8 @@
 import { getTranslations } from 'next-intl/server';
 import { OnboardWizard } from '@/components/products/OnboardWizard';
 
+export const revalidate = 30;
+
 export default async function ProductOnboardPage() {
   const t = await getTranslations('products');
   return (

@@ -12,6 +12,8 @@ import { RelativeTime } from '@/components/shared/RelativeTime';
 import { TransactionStatusBadge } from '@/components/transactions/TransactionStatusBadge';
 import { FormattedMoney } from '@/components/shared/FormattedMoney';
 
+export const revalidate = 30;
+
 export default async function MachineDetailPage({
   params,
 }: {

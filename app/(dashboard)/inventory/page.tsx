@@ -2,6 +2,8 @@ import { getTranslations } from 'next-intl/server';
 import { createClient } from '@/lib/supabase/server';
 import { InventoryTable } from '@/components/inventory/InventoryTable';
 
+export const revalidate = 30;
+
 export default async function InventoryPage() {
   const t = await getTranslations('inventory');
   const supabase = createClient();

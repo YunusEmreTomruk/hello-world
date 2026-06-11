@@ -4,6 +4,8 @@ import { createClient } from '@/lib/supabase/server';
 import { MaintenanceQR } from '@/components/machines/MaintenanceQR';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
+export const revalidate = 30;
+
 export default async function MaintenancePage({ params }: { params: { machineId: string } }) {
   const t = await getTranslations('machine');
   const supabase = createClient();
