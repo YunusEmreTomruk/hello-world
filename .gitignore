@@ -31,3 +31,6 @@ npm-debug.log*
 coverage/
 playwright-report/
 test-results/
+
+# claude code
+.claude/
